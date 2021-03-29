@@ -1,24 +1,19 @@
 # Feature List 
 
-## Profile page
-* Users have their own public profile page displaying their added products
-* Nav-bar displaying "click-able" profile icon 
-* Beautiful Styling
-* Bug-free navigation
+## Lists
+* Users can see/create/edit/delete a list
+* A list contains tasks on it
+* Demo User can see the demo list.
 
-## Products
-* Users can see all products based on how recently they were posted via Home Page
-* When clicking on a product, it will pull up more information on the product. 
-* Beautiful Styling
-* Bug-free navigation
+## Tasks
+* Logged in user can see/create/edit/delete a task
+* Logged in user can click a 'completed' button to show they finished that task
+* Demo User can see the all the demo tasks in the list
 
-## Product Discussion
-* When clicking on the comments button, it will pull up a comments section with all comments relating to that product
-* Users can add a product to their profiles
-* Beautiful Styling
-* Bug-free navigation
+## List summary (time, num tasks, num completed)
+* Logged in user can see their progress on a 'progress bar' based off how many tasks are completed
+* Logged in user can see how much time it has taken them to finish their tasks/list
 
 ## Search
-* Users can search products via a search-bar in the nav-bar
-* Beautiful Styling
-* Bug-free navigation
+* Logged in user can search their lists via a search-bar in the nav-bar
+
