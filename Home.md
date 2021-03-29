@@ -1,1 +1,1 @@
-Welcome to a clone of Product Hunt called "Product Pursuit"
+Welcome to a clone of Product Hunt called "Commodity Quest"
