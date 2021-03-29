@@ -7,7 +7,6 @@
 ## Tasks
 * Logged in user can see/create/edit/delete a task
 * Logged in user can click a 'completed' button to show they finished that task
-*
 
 ## List summary (time, num tasks, num completed)
 * Logged in user can see their progress on a 'progress bar' based off how many tasks are completed
