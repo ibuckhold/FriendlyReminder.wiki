@@ -3,7 +3,6 @@
 ## Lists
 * Users can see/create/edit/delete a list
 * A list contains tasks on it
-* Demo User can see the demo list.
 
 ## Tasks
 * Logged in user can see/create/edit/delete a task
