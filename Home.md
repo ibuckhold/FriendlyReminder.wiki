@@ -1,1 +1,1 @@
-Welcome to the Solo-Project wiki!
+Welcome to Friendly Reminder
