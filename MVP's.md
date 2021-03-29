@@ -1,6 +1,7 @@
 # Feature List 
-## Lists
-* Logged in user can see/create/edit/delete a list
+
+## Products
+* Logged in user can see/create/edit/delete a product.
 * A list contains tasks on it
 * Demo User can see the demo list.
 
