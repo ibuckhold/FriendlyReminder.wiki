@@ -23,11 +23,17 @@
 
 # Frontend Routes
 
-### / 
+### `/` 
    * Splash Page
 
-### /login
+### `/login`
    * Session Login Form
 
-### /signup
+### `/signup`
    * Session Signup Form
+
+### `/lists`
+   * Show Lists
+
+### `/tasks`
+   * Show Tasks
