@@ -2,4 +2,4 @@
 
 * [MVP Features](https://github.com/ibuckhold/Solo-Project/wiki/MVP's)
 * [Database Schema](https://github.com/ibuckhold/Solo-Project/wiki/Database-Schema)
-* 
+* [Routes](https://github.com/ibuckhold/Solo-Project/wiki/Routes)
