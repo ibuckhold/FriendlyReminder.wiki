@@ -1,13 +1,13 @@
 # Feature List 
 
-## Lists
-* Users can see/create/edit/delete a list
-* A list contains tasks on it
-
 ## Tasks
 * Users can see/create/edit/delete a task
 * Users can click a 'completed' button to show they finished that task
 * Users can click a task to see more details about that task
+
+## Lists
+* Users can see/create/edit/delete a list
+* A list contains tasks on it
 
 ## List summary (time, num tasks, num completed)
 * Users can see their progress on a 'progress bar' based off how many tasks are completed
