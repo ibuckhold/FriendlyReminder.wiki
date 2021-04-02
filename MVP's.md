@@ -15,5 +15,5 @@
 * Users can set a deadline for their lists
 
 ## Search
-* Logged in user can search their lists via a search-bar in the nav-bar
+* Logged in user can search their lists via a dropdown on their profile page
 
